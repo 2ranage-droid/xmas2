@@ -418,5 +418,3 @@
         window.addEventListener('DOMContentLoaded', start);
     }
 })();
-    }
-})();
