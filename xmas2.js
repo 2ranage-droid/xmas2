@@ -8,12 +8,12 @@
     // і за потреби посилання на різдвяну зірку (zirka.jpg) для анімації взимку.
     var CONFIG = {
         backgrounds: {
-            winter: '',
-            spring: '',
-            summer: '',
-            autumn: ''
+            winter: 'https://cdn.jsdelivr.net/gh/2ranage-droid/xmas2@main/winter.jpg',
+            spring: 'https://cdn.jsdelivr.net/gh/2ranage-droid/xmas2@main/spring.jpg',
+            summer: 'https://cdn.jsdelivr.net/gh/2ranage-droid/xmas2@main/summer.jpg',
+            autumn: 'https://cdn.jsdelivr.net/gh/2ranage-droid/xmas2@main/autumn.jpg'
         },
-        winterStarUrl: '',
+        winterStarUrl: 'https://cdn.jsdelivr.net/gh/2ranage-droid/xmas2@main/zirka.png',
         bgOpacity: 0.38,
         particleCount: 50,
         starSizePx: 140
